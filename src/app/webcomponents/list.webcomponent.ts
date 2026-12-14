@@ -1,17 +1,18 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { MatButton } from '@angular/material/button';
 import { TranslatePipe } from '@ngx-translate/core';
+import { AlertComponent } from '@shared';
 import { DummyWebcomponent } from './dummy-webcomponent';
 
 @Component({
   selector: 'smp-list',
-  imports: [TranslatePipe],
+  imports: [TranslatePipe, MatButton, AlertComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
-  template: `
-    <h2 class="name">smp-list</h2>
-    <p class="text">{{ 'DUMMY.TEXT' | translate }}</p>
-  `,
+  templateUrl: './dummy-webcomponent.html',
 })
 export class ListWebcomponent extends DummyWebcomponent {
+  readonly name = 'smp-list';
+
   constructor() {
     super();
   }

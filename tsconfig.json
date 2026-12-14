@@ -14,6 +14,7 @@
     "target": "ES2022",
     "module": "preserve",
     "paths": {
+      "@shared": ["./shared/src/public-api.ts"],
       "@shared/*": ["./shared/src/*"]
     }
   },

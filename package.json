@@ -22,7 +22,9 @@
     "@angular/material": "^22.0.0",
     "@angular/material-luxon-adapter": "^22.0.0",
     "@angular/platform-browser": "^22.3.0",
-    "@ngx-translate/core": "^18.1.0",
+    "@ngx-translate/core": "^16.0.4",
+    "@myhealth-belgium/design-kit": "^4.1.0",
+    "@myhealth-belgium/myhealth-additional-ui-components": "^2.1.0",
     "@smals-belgium-shared/vas-evaluation-form-ui-core": "^21.3.3",
     "@smals-belgium-shared/vas-evaluation-form-ui-material": "^21.3.3",
     "luxon": "^3.7.2",
@@ -44,5 +46,15 @@
     "prettier": "^3.8.1",
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.0.0"
+  },
+  "overrides": {
+    "@myhealth-belgium/design-kit": {
+      "@angular/material": "$@angular/material"
+    },
+    "@myhealth-belgium/myhealth-additional-ui-components": {
+      "@angular/core": "$@angular/core",
+      "@angular/common": "$@angular/common",
+      "@angular/material": "$@angular/material"
+    }
   }
 }
