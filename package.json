@@ -1,0 +1,60 @@
+{
+  "name": "shared-medication-prescription-webcomponent",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build",
+    "watch": "ng build --watch --configuration development",
+    "lint": "eslint .",
+    "test": "jest"
+  },
+  "private": true,
+  "packageManager": "npm@10.9.8",
+  "dependencies": {
+    "@angular/animations": "^22.3.0",
+    "@angular/cdk": "^22.0.0",
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/elements": "^22.3.0",
+    "@angular/forms": "^22.3.0",
+    "@angular/material": "^22.0.0",
+    "@angular/material-luxon-adapter": "^22.0.0",
+    "@angular/platform-browser": "^22.3.0",
+    "@ngx-translate/core": "^16.0.4",
+    "@myhealth-belgium/design-kit": "^4.1.0",
+    "@myhealth-belgium/myhealth-additional-ui-components": "^2.1.0",
+    "@smals-belgium-shared/vas-evaluation-form-ui-core": "^21.3.3",
+    "@smals-belgium-shared/vas-evaluation-form-ui-material": "^21.3.3",
+    "luxon": "^3.7.2",
+    "ngx-markdown": "^22.1.1",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.3.1",
+    "@angular/cli": "^22.3.1",
+    "@angular/compiler-cli": "^22.3.0",
+    "@eslint/js": "^9.0.0",
+    "@types/jest": "^30.0.0",
+    "angular-eslint": "^22.8.0",
+    "eslint": "^9.0.0",
+    "jest": "^30.0.0",
+    "jest-environment-jsdom": "^30.0.0",
+    "jest-preset-angular": "^17.0.3",
+    "prettier": "^3.8.1",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.0.0"
+  },
+  "overrides": {
+    "@myhealth-belgium/design-kit": {
+      "@angular/material": "$@angular/material"
+    },
+    "@myhealth-belgium/myhealth-additional-ui-components": {
+      "@angular/core": "$@angular/core",
+      "@angular/common": "$@angular/common",
+      "@angular/material": "$@angular/material"
+    }
+  }
+}

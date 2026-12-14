@@ -1,0 +1,11 @@
+<h2 class="name">{{ name }}</h2>
+<p class="text">{{ 'DUMMY.TEXT' | translate }}</p>
+<button matButton="filled" class="open-alert" type="button" (click)="openAlert()">Alert</button>
+@if (alertOpen()) {
+  <app-alert
+    [severity]="AlertType.Info"
+    [message]="'DUMMY.TEXT'"
+    [dismissible]="true"
+    [retry]="false"
+    (clickClose)="closeAlert()" />
+}
